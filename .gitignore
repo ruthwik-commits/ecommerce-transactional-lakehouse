@@ -1,0 +1,14 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local secrets and editor settings
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
